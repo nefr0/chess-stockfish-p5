@@ -14,3 +14,9 @@ A FEN record contains six fields. The separator between fields is a space. The f
 4. En passant target square in algebraic notation. If there's no en passant target square, this is "-". If a pawn has just made a two-square move, this is the position "behind" the pawn. This is recorded regardless of whether there is a pawn in position to make an en passant capture.[2]
 5. Halfmove clock: This is the number of halfmoves since the last capture or pawn advance. This is used to determine if a draw can be claimed under the fifty-move rule.
 6. Fullmove number: The number of the full move. It starts at 1, and is incremented after Black's move.
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License).
